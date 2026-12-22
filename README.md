@@ -32,4 +32,4 @@ Engineer specialising in computational fluid dynamics, heat transfer and process
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/veloy/) · [Contact form](https://veloyfernandes.com/#contact)
+[LinkedIn](https://www.linkedin.com/in/veloy/) · [AAU research profile](https://vbn.aau.dk/en/persons/vfe/) · [Contact form](https://veloyfernandes.com/#contact)
